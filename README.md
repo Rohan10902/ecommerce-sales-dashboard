@@ -1,6 +1,6 @@
 # E-commerce sales and order operations
 
-Interactive browser edition of Rohan Salunke’s Power BI project. Open [the dashboard](https://rohan10902.github.io/ecommerce-sales-dashboard/) when GitHub Pages is enabled, or download index.html and open it locally.
+Interactive browser edition Power BI project. Open [the dashboard](https://rohan10902.github.io/ecommerce-sales-dashboard/) when GitHub Pages is enabled, or download index.html and open it locally.
 
 ## What the report shows
 
