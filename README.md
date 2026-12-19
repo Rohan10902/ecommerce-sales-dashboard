@@ -2,7 +2,9 @@
 
 [Open the interactive dashboard](https://rohan10902.github.io/ecommerce-sales-dashboard/)
 
-Which brand led sales, and which sold the most units? Across 5,095 orders, Intel led by order value at 18.76 million. Samsung led by volume with 2,965 units. Use the year filter to see how the rankings changed.
+Across 5,095 orders, **Intel** led by order value at 18.76 million. **Samsung** sold the most units at 2,965. Use the year filter to see how the rankings changed.
+
+[![Monthly order value for 2020–2022 combined. March led with 27.9 million.](assets/order-value.svg)](https://rohan10902.github.io/ecommerce-sales-dashboard/)
 
 ## Sales by year
 
